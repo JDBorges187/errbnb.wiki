@@ -15,9 +15,12 @@ Errbnb is a place for software engineers, developers, and remote workers to find
 * Website will utilize the Heroku platform for hosting.
 
 ## 3. Spots
-## 4. Bookings
-## 5. Spots search (by location & availability) & Google Maps on search
-## 6. Reviews
+## 4. Reviews
+## 5. Bookings
+ * Form
+ * View their Bookings
+## 6. Spots search (by location & availability) & Google Maps on search
+
 
 ## 7. Production Readme
 * Brief explanation of what the app is and does.

@@ -6,9 +6,9 @@ Errbnb is a place for software engineers, developers, and remote workers to find
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like creating a Bookshelf or leaving a Review).
+* Users can't use certain features without logging in (like booking a spot).
 * Logged in users are directed to the home page.
-* Logged out users are directed to a page displaying recently reviewed books.
+* Logged out users are directed to a page displaying spots
 
 
 ## 2. Hosting on Heroku
